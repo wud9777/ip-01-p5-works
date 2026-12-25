@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUMEN ECHO · p5.js Works
+   TWO STUDIES · p5.js Works
    董杰 · 25610706130021 · 互动编程 作业一
    全站只使用以下五个主色，与两件 p5 作品保持一致。
    ========================================================================== */
@@ -56,6 +56,11 @@ body.work-page {
   height: 100vh;
   overflow: hidden;
   background: var(--night);
+}
+
+/* 静态作品的页面底色与画布纸色一致，避免画布外出现第六个色相。 */
+body.static-page {
+  background: #d5d2c8;
 }
 
 body.work-page main {

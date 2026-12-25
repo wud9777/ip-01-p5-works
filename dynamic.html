@@ -3,32 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="《回声潮》——董杰的 p5.js 交互动态作品。移动鼠标、点击、按空格或 1/2/3 与画面互动。">
-  <title>回声潮 · ECHO TIDE — 互动编程 01</title>
+  <meta name="description" content="《必要的风格 / NECESSARY STYLE》——董杰的 p5.js 交互流场作品。移动鼠标推开节点，点击让网格归位。">
+  <title>必要的风格 · NECESSARY STYLE — 互动编程 01</title>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body class="work-page dynamic-page">
-  <main id="sketch" aria-label="p5.js 交互动态作品《回声潮》。移动鼠标牵引潮汐，点击释放脉冲，空格暂停，数字键改变速度，R 重置。"></main>
+  <main id="sketch" aria-label="p5.js 交互流场作品《必要的风格》。移动鼠标推开网格节点，点击让所有节点回到初始网格。"></main>
 
   <div class="hud" aria-hidden="false">
     <div class="hud__top">
       <header>
-        <p class="hud__kicker">p5.js / interaction study</p>
-        <h1 class="hud__title">回声潮<span>ECHO TIDE</span></h1>
+        <p class="hud__kicker">p5.js / flow field study</p>
+        <h1 class="hud__title">必要的风格<span>NECESSARY STYLE</span></h1>
       </header>
       <div class="hud__state" aria-live="polite">
-        <span id="state-pause">FLOWING</span>
-        <span id="state-speed">SPEED ×1.0</span>
+        <span>FLOWING</span>
+        <span id="state-nodes">NODES</span>
       </div>
     </div>
 
     <div class="hud__bottom">
       <div class="hud__legend">
-        <span><b>MOVE / DRAG</b> 牵引潮汐</span>
-        <span><b>CLICK</b> 释放脉冲</span>
-        <span><b>SPACE</b> 暂停 / 继续</span>
-        <span><b>1 · 2 · 3</b> 速度</span>
-        <span><b>R</b> 重置</span>
+        <span><b>MOVE / DRAG</b> 推开节点</span>
+        <span><b>CLICK</b> 让网格归位</span>
       </div>
       <p class="hud__credit">董杰 · 25610706130021<br>互动编程 · 2026 秋</p>
     </div>
